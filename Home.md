@@ -22,6 +22,7 @@ Personal list of links for learning Python, Computer Science, and Data Science
 ### Computer Science: 
 - [CS50: Harvard Intro to CS](https://www.youtube.com/playlist?list=PLhQjrBD2T382eX9-tF75Wa4lmlC7sxNDH)
 - [Intuitive guide to Data Structures & Algorithms](https://www.interviewcake.com/article/python/big-o-notation-time-and-space-complexity?course=dsa)
+- [Map of Computer Science](https://www.flickr.com/photos/95869671@N08/36231833334/in/photostream/)
 
 ### Miscellaneous:
 #### GitHub:
