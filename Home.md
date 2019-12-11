@@ -2,6 +2,7 @@
 Personal list of links for learning Python, Computer Science, and Data Science
 
 ## Data Science:
+- [Data Science Roadmap](https://s3-ap-south-1.amazonaws.com/av-blog-media/wp-content/uploads/2019/01/The-Ultimate-Learning-Path-to-Becoming-a-Data-Scientist-in-2019-PNG.png)
 ### Statistics: 
 - [Cartoon Guide to Statistics](http://www.larrygonick.com/titles/science/the-cartoon-guide-to-statistics/)
 - [Khan Academy- Statistics and Probability](https://www.khanacademy.org/math/statistics-probability)
